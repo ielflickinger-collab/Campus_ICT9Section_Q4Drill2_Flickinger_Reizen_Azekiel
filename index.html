@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Grades Status</title>
+</head>
+<style>
+	body{
+		text-align: center;
+		background-color:black ;
+		color: white;
+
+	}
+
+	input, select, textarea{
+        width: 25%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+   	.box{
+		color: black;
+		border: 2px black;
+		padding: 20px;
+		box-shadow: 0 4px 8px;
+		background-color: black;
+		color: white;
+		font-size: 25px;
+		border-radius: 1000px;
+		text-align: center;
+	}
+</style>
+<body>
+
+	<div class="box">
+	<input type="number" id="usage1" placeholder="Input your usage">
+
+	<br> <br>
+
+	<button onclick="calculate()">COMPUTE</button>
+
+
+	<script>
+		function calculate(){
+			let num1 = parseFloat (document.getElementById('usage1').value);
+
+			let usage = num1
+
+			if (usage <= 100){
+			document.write("Lifeline Consumer: " + usage + "<br>" + "Discounted electricity rates")
+			} else if (usage <= 200){
+			document.write("Low Consumption: " + usage + "<br>" + "Normal residential rate")
+			} else if (usage <= 300){
+			document.write("Avarage Consumption: " + usage + "<br>" + "Typical electricity usage")
+			} else if (usage <= 500){
+				document.write("Higher Consumption" + usage + "<br>" + "higher electricity usage")
+			} else{
+			document.write("Very High Consumption: " + usage + "<br>" + "Heavy electricity users")
+			}
+		}
+	</script>
+</div>
+
+</body>
+</html> 
